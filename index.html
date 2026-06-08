@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Siswa</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    padding:20px;
+    background:linear-gradient(
+        -45deg,
+        #fff5f8,
+        #ffe4ec,
+        #ffd6e7,
+        #ffcce2
+    );
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* LOVE & BUNGA JATUH */
+.fall{
+    position:absolute;
+    top:-50px;
+    font-size:30px;
+    animation:fall linear infinite;
+    opacity:0.9;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-50px) rotate(0deg);
+    }
+    100%{
+        transform:translateY(120vh) rotate(360deg);
+    }
+}
+
+.f1{left:5%;animation-duration:8s;}
+.f2{left:15%;animation-duration:10s;}
+.f3{left:25%;animation-duration:7s;}
+.f4{left:35%;animation-duration:11s;}
+.f5{left:45%;animation-duration:9s;}
+.f6{left:55%;animation-duration:8s;}
+.f7{left:65%;animation-duration:12s;}
+.f8{left:75%;animation-duration:10s;}
+.f9{left:85%;animation-duration:9s;}
+.f10{left:95%;animation-duration:11s;}
+
+header{
+    text-align:center;
+    margin-bottom:25px;
+    z-index:2;
+}
+
+header h1{
+    font-size:38px;
+    color:#ff69b4;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    text-shadow:
+    0 0 10px #fff,
+    0 0 20px #ffd6e8,
+    0 0 30px #ffb6d9;
+}
+
+header p{
+    color:#c85b95;
+    margin-top:8px;
+}
+
+.card{
+    width:380px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    z-index:2;
+
+    background:rgba(255,255,255,0.55);
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,0.7);
+
+    box-shadow:
+    0 0 15px rgba(255,182,217,0.8),
+    0 0 35px rgba(255,192,203,0.7);
+}
+
+.profile-img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    margin-bottom:15px;
+}
+
+.card h2{
+    color:#ff5ca8;
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.desc{
+    color:#8a5670;
+    line-height:1.8;
+}
+
+.quote{
+    margin-top:20px;
+    color:#c25d91;
+    font-style:italic;
+}
+
+.social{
+    margin-top:25px;
+}
+
+.social a{
+    color:#ff69b4;
+    text-decoration:none;
+    font-size:28px;
+    margin:0 12px;
+    transition:0.3s;
+}
+
+.social a:hover{
+    color:#ff3f9b;
+    transform:scale(1.2);
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOVE & BUNGA JATUH -->
+<div class="fall f1">🌷</div>
+<div class="fall f2">💖</div>
+<div class="fall f3">🌷</div>
+<div class="fall f4">💕</div>
+<div class="fall f5">🌷</div>
+<div class="fall f6">💗</div>
+<div class="fall f7">🌷</div>
+<div class="fall f8">💞</div>
+<div class="fall f9">🌷</div>
+<div class="fall f10">💖</div>
+
+<header>
+    <h1>🌷 Profile Diri Siswa 🌷</h1>
+    <p>✨ Kreatif • Modern • Informatika ✨</p>
+</header>
+
+<div class="card">
+
+    <img src="IMG_5700.jpeg" alt="Foto Profil" class="profile-img">
+
+    <h2>Farela Putri Yulianto</h2>
+
+    <div class="desc">
+        <p><b>Kelas:</b> X-A</p>
+        <p><b>Sekolah:</b> SMKS Kesehatan Yannas Husada Bangkalan</p>
+        <p><b>Hobi:</b> Travelling</p>
+    </div>
+
+    <div class="quote">
+        "Jangan menghitung hari, buatlah hari-hari itu berarti."
+    </div>
+
+    <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+
+</div>
+
+</body>
+</html>
